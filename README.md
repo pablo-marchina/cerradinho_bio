@@ -1,3 +1,15 @@
+# GuaráTracking — Industrial IoT Prototype
+
+Team project developed with CerradinhoBio to track equipment undergoing external maintenance using reusable devices, GNSS positioning and tamper-event monitoring.
+
+**Engineering focus:** ESP32 firmware, C/C++, embedded integration and simulation/bench validation.
+
+**Status:** a prototype is documented in Wokwi and on physical hardware. The original record distinguishes confirmed tests, failures, planned retests and unimplemented integrations; no complete production deployment is implied.
+
+See the original documentation and test evidence below.
+
+---
+
 # Inteli - Instituto de Tecnologia e Liderança
 
 <p align="center">
