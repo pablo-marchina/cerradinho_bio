@@ -8,6 +8,20 @@ Team project developed with CerradinhoBio to track equipment undergoing external
 
 See the original documentation and test evidence below.
 
+## Hardware and validation evidence
+
+```mermaid
+flowchart LR
+ A[GNSS and tamper inputs] --> B[ESP32 firmware]
+ B --> C[Local event handling and connectivity]
+ C --> D[Maintenance tracking workflow]
+```
+
+This is a conceptual prototype flow. The documentation distinguishes physical and simulated tests, including disconnection, seal events, local queuing, power loss and command handling. Pending checks are not counted as successful hardware tests.
+
+[Full technical report](document/documentacao.md) · [Sprint 3 test records](document/outros/reports/Sprint03/casos-de-teste/README.md) · [Wokwi circuit](assets/3-desenvolvimento-resultados/3.4.1-prototipo-wokwi/circuito.png) · [Firmware wiring](src/firmware/prototipo_3botoes/LIGACOES.md) · [Technical case study](https://pablo-marchina.github.io/case-studies.html#guara).
+
+
 ---
 
 # Inteli - Instituto de Tecnologia e Liderança
